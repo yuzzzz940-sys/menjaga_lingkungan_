@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pencemaran Lingkungan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef6f5;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1f7a8c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            background-color: #bfdbf7;
+            padding: 15px;
+        }
+        nav button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            background-color: #1f7a8c;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        nav button:hover {
+            background-color: #145a64;
+        }
+        section {
+            display: none;
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        img {
+            max-width: 500px;
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #1f7a8c;
+            color: white;
+        }
+        
+        /* Tambahan CSS untuk tombol kembali agar terlihat bagus */
+        .btn-kembali {
+            margin-top: 20px;
+            padding: 10px 15px;
+            background-color: #6c757d;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn-kembali:hover {
+            background-color: #5a6268;
+        }
+    </style>
+
+    <script>
+        function tampilkan(id) {
+            document.getElementById("air").style.display = "none";
+            document.getElementById("tanah").style.display = "none";
+            document.getElementById("udara").style.display = "none";
+            document.getElementById(id).style.display = "block";
+        }
+
+        /* Fungsi tambahan untuk menyembunyikan semua halaman */
+        function kembali() {
+            document.getElementById("air").style.display = "none";
+            document.getElementById("tanah").style.display = "none";
+            document.getElementById("udara").style.display = "none";
+        }
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>Pencemaran Lingkungan</h1>
+    <p>Pilih jenis pencemaran untuk melihat penjelasannya</p>
+</header>
+
+<nav>
+    <button onclick="tampilkan('air')">🌊 Air</button>
+    <button onclick="tampilkan('tanah')">🌱 Tanah</button>
+    <button onclick="tampilkan('udara')">🌫️ Udara</button>
+</nav>
+
+<section id="air">
+    <h2>Pencemaran Air</h2>
+    <img src="air.jpg">
+    <p>
+      <b>PENGERTIAN</b><br>
+      Pencemaran air adalah kondisi ketika air tercampur dengan zat berbahaya sehingga kualitasnya menurun dan tidak layak digunakan oleh makhluk hidup.
+     
+     <br><br><b>PENYEBAB DARI PENCEMARAN AIR</b><br>
+Pencemaran air umumnya disebabkan oleh limbah rumah tangga seperti deterjen dan sampah, limbah industri berupa bahan kimia, limbah pertanian seperti pupuk dan pestisida, serta kotoran hewan dan manusia. Zat-zat tersebut masuk ke sungai, danau, laut, atau air tanah tanpa pengolahan yang baik.
+     
+    <br><br><b>AKIBAT DARI PENCEMARAN AIR</b><br>
+Akibatnya pencemaran air, ekosistem perairan rusak, ikan dan biota air bisa mati, serta air menjadi berbau, keruh, dan beracun. Bagi manusia, air tercemar dapat menyebabkan berbagai penyakit seperti diare, kolera, tifus, dan gangguan kulit. Selain itu, pencemaran air juga merugikan kegiatan ekonomi, seperti perikanan dan pertanian.
+
+    <br><br><b>UPAYA DARI PENCEGAHAN PENCEMARAN AIR</b><br>
+Upayanya pencegahan pencemaran air dapat dilakukan dengan tidak membuang sampah ke perairan, mengolah limbah sebelum dibuang, mengurangi penggunaan bahan kimia berbahaya, serta meningkatkan kesadaran masyarakat untuk menjaga kebersihan sumber air.
+
+    
+    <br><br><b>KESIMPULAN</b><br>
+Singkatnya adalah, pencemaran air merupakan masalah lingkungan serius yang harus dicegah agar ketersediaan air bersih tetap terjaga.
+    </p>
+    <button class="btn-kembali" onclick="kembali()">⬅️ Kembali ke Menu</button>
+</section>
+
+<section id="tanah">
+    <h2>Pencemaran Tanah</h2>
+    <img src="tanah.jpg">
+    <p>
+        <b>PENGERTIAN</b><br>
+        Pencemaran tanah adalah kondisi ketika tanah
+        tercemar oleh zat berbahaya sehingga kualitas
+        kesuburannya menurun serta tidak dapat berfungsi
+        dengan baik bagi makhluk hidup.
+
+    <br><br><b>PENYEBAB DARI PENCEMARAN TANAH</b><br>
+Pencemaran tanah umumnya disebabkan oleh pembuangan sampah sembarangan, terutama sampah anorganik seperti plastik dan logam, limbah industri yang mengandung bahan kimia beracun, penggunaan pestisida dan pupuk kimia berlebihan dalam pertanian, serta tumpahan minyak dan limbah B3 (Bahan Berbahaya dan Beracun). Zat-zat tersebut meresap ke dalam tanah dan merusak struktur serta kandungan alaminya.
+
+    <br><br><b>DAMPAK DARI PENCEMARAN TANAH</b><br>
+Dampak pencemaran tanah antara lain menurunnya kesuburan tanah, terhambatnya pertumbuhan tanaman, dan matinya organisme tanah seperti cacing. Selain itu, zat beracun dalam tanah dapat mencemari air tanah dan masuk ke rantai makanan, sehingga membahayakan kesehatan manusia, misalnya menyebabkan keracunan dan gangguan kesehatan jangka panjang.
+
+    <br><br><b>UPAYA DARI PENCEGAHAN PENCEMARAN TANAH</b><br>
+Upaya pencegahan pencemaran tanah dapat dilakukan dengan mengelola sampah dengan benar, mengurangi penggunaan bahan kimia berbahaya, mendaur ulang limbah, serta mengolah limbah industri sesuai aturan. Dengan menjaga tanah dari pencemaran, lingkungan tetap sehat dan kehidupan dapat berlangsung secara berkelanjutan.
+
+    <br><br><b>KESIMPULAN DARI PENCEMARAN UDARA</b><br>
+Pencemaran tanah merusak kualitas dan kesuburan tanah serta membahayakan makhluk hidup. Oleh karena itu, pengelolaan limbah yang baik dan kepedulian lingkungan sangat diperlukan untuk mencegah pencemaran tanah.
+    </p>
+    <button class="btn-kembali" onclick="kembali()">⬅️ Kembali ke Menu</button>
+</section>
+
+<section id="udara">
+    <h2>Pencemaran Udara</h2>
+    <img src="udara.jpg">
+    <p>
+      <b>Pengertian</b><br>
+      Pencemaran udara adalah kondisi ketika udara
+      mengandung zat berbahaya dalam jumlah berlebihan
+      sehingga kualitas udara menurun dan membahayakan
+      makhluk hidup serta lingkungan.
+      
+    <br><br><b>PENYEBAB DARI PENCEMARAN UDARA</b><br>
+Pencemaran udara disebabkan oleh berbagai aktivitas manusia dan faktor alam. Sumber utamanya antara lain asap kendaraan bermotor, emisi pabrik dan industri, pembakaran sampah, kebakaran hutan, serta asap rokok. Selain itu, letusan gunung berapi juga dapat mencemari udara secara alami.
+
+
+     <br><br><b>DAMPAK DARI PENCEMARAN UDARA</b><br>
+Dampak pencemaran udara sangat berbahaya bagi kesehatan, seperti gangguan pernapasan (ISPA), asma, iritasi mata, hingga penyakit jantung. Bagi lingkungan, pencemaran udara dapat menyebabkan hujan asam, pemanasan global, dan kerusakan lapisan ozon, yang berdampak pada perubahan iklim dan ekosistem.
+
+    <br><br><b>UPAYA DARI PENCEMARAN UDARA</b><br>
+Upaya pencegahan pencemaran udara dapat dilakukan dengan mengurangi penggunaan kendaraan pribadi, menggunakan transportasi umum, tidak membakar sampah, menanam pohon, serta mengendalikan emisi industri. Dengan menjaga kualitas udara, kesehatan manusia dan kelestarian lingkungan dapat terlindungi.
+
+    <br><br><b>KESIMPULAN DARI PENCEMARAN UDARA</b><br>
+  Pencemaran udara merupakan masalah lingkungan yang berdampak buruk bagi kesehatan manusia dan kelestarian lingkungan. Penyebab utamanya berasal dari aktivitas manusia seperti kendaraan dan industri, sehingga perlu upaya bersama untuk menguranginya.
+    </p>
+    <button class="btn-kembali" onclick="kembali()">⬅️ Kembali ke Menu</button>
+</section>
+
+<footer>
+    <p>© 2026 | Web Edukasi Lingkungan</p>
+</footer>
+
+</body>
+</html>
